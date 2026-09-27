@@ -21,10 +21,10 @@ ________________________________________________________________________________
 
 
 <p align="center">
-♡ pjsk en: 572574939375484935 (ffxiv edgy bunboi)
+♡ pjsk en: 572574939375484935 (noiz)
 </p>
 <p align="center">
-♡ FFXIV: Iast Iove (Jenova)
+♡ FFXIV: Seragaki Aoba (Jenova)
 </p>
 <p align="center">
 ♡ adiós pjsk hola dmmd
