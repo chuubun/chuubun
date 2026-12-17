@@ -8,7 +8,7 @@
 
 </p> <p align="center">
   <img src="https://files.catbox.moe/3f4yvc.webp" width="20" />
-<p align="center"><i>«My love will be with you forever, my dearest children.»</i>
+<p align="center"><i>«crimson promise»</i>
 
 <p align="center">
 ______________________________________________________________________________________________
@@ -27,7 +27,7 @@ ________________________________________________________________________________
 ♡ FFXIV: Seragaki Aoba (Jenova)
 </p>
 <p align="center">
-♡ adiós pjsk hola dmmd
+
 </p>
 
 <p align="center">
